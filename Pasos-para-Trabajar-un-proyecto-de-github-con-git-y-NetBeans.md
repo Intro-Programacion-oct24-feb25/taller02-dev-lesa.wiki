@@ -27,11 +27,15 @@ abrimos Neatbeans para crear un proyecto
 
 Dentro de _Project location_ elegimos la ruta de nuestro repositorio ya clonado
 
-# Escribimos el comando para imprimir un texto
+# Comando para imprimir un texto
 Escribimos el siguiente comando _System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");_
 ![image](https://github.com/user-attachments/assets/c5ded92b-7710-4284-b70c-93795d9f0bb5)
 
+# Actualizar el repositorio de github
+
 luego volvemos a git bash y escribimos el comando _git status_ para ver el log de los archivos
+
+![image](https://github.com/user-attachments/assets/90c6d5c3-aa42-4732-bde9-71af71ddb770)
 
 Escribimos _git add_ para añadir los archivos
 
@@ -39,8 +43,15 @@ Escribimos _git add_ para añadir los archivos
 
 escribimos _git commit -a -m "primer commit"_ 
 _entre las comillas elegimos el mensaje que aparecerá en github_
+
 ![image](https://github.com/user-attachments/assets/8a9a42f0-da30-4d6b-bb32-a59414f70734)
 
 escribimos _git push_ para subir los archivos a github
+
 ![image](https://github.com/user-attachments/assets/2b2e8276-9510-4fb8-9bd5-e8edd6633177)
-_si no hemos iniciado sesion o usado un token antes, se debe hacer en este momento_
+
+_si no hemos iniciado sesión o usado un token antes, se debe hacer en este momento_
+
+**volvemos a github y veremos los archivos actualizados a la nueva versión o los nuevos archivos subidos**
+
+![image](https://github.com/user-attachments/assets/4b41abf1-c753-4264-a997-c3e17e0e1899)
