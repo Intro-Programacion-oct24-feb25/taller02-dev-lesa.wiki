@@ -20,7 +20,7 @@ Clonamos el repositorio con _git clone "URL del repositorio"_
 
 **luego entramos al repositorio con el comando _cd "el nombre de la carpeta del repositorio_"**
 
-# Abrir NEtBeans
+# Abrir el IDE de NetBeans
 abrimos Neatbeans para crear un proyecto
 
 ![ejemplo-clase02-git-github-6](https://github.com/user-attachments/assets/b97dd67a-b094-4b7a-98fb-384138e3e388)
